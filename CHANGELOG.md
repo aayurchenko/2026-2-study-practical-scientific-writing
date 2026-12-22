@@ -1,3 +1,11 @@
+# [6.0.0](https://gitverse.ru/aayurchenko/2026-2-study-practical-scientific-writing/compare/v5.0.0...v6.0.0) (2026-12-22)
+
+### Features
+
+* **lab06:** compare BibTeX and Biber citation styles ([b1af1d9](https://gitverse.ru/aayurchenko/2026-2-study-practical-scientific-writing/commits/b1af1d9938a02f124638708ff1ec393ec30de8dc))
+* **lab06:** document bibliography experiments ([cb18492](https://gitverse.ru/aayurchenko/2026-2-study-practical-scientific-writing/commits/cb18492f1fb5f2d792efa699ba7e7a17afeb5070))
+* **lab06:** prepare slides on bibliography in LaTeX ([516f326](https://gitverse.ru/aayurchenko/2026-2-study-practical-scientific-writing/commits/516f326cbf4452bf12f317c61470cd3fb8122c92))
+
 # [5.0.0](https://gitverse.ru/aayurchenko/2026-2-study-practical-scientific-writing/compare/v4.0.0...v5.0.0) (2026-11-06)
 
 ### Features
