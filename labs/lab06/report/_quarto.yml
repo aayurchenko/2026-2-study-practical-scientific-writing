@@ -23,7 +23,7 @@ crossref:
   lol-title: "Листинги"
 ## Bibliography
 bibliography:
-  - bib/cite.bib
+  - bib/learnlatex.bib
 csl: _resources/csl/gost-r-7-0-5-2008-numeric.csl
 ## Formats
 format:
@@ -42,13 +42,13 @@ format:
     number-sections: true
     colorlinks: false
     toc-depth: 2
-    lof: true # List of figures
-    lot: true # List of tables
+    lof: false # List of figures
+    lot: false # List of tables
     #### Document
     documentclass: scrreprt
     papersize: a4
     fontsize: 12pt
-    linestretch: 1.5
+    linestretch: 1.32
     #### Language
     babel-lang: russian
     babel-otherlangs: english
