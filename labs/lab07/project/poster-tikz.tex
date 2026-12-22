@@ -1,0 +1,33 @@
+\documentclass[24pt,a0paper,portrait]{tikzposter}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usetheme{Simple}
+\definecolor{MyBlue}{RGB}{20,63,122}
+\title{Производная произведения}
+\author{Артём Юрченко}
+\institute{РУДН}
+\begin{document}
+\maketitle
+\begin{columns}
+  \column{0.5}
+  \block{Задача}{\LARGE
+    Найти наклон касательной к графику $f(x)=x^2\sin x$
+    в точке $x_0=\pi/2$.}
+  \column{0.5}
+  \block{Правило произведения}{\LARGE
+    Если $f=gh$, то $f'=g'h+gh'$.}
+\end{columns}
+\block{Вычисление производной}{\LARGE
+  \[f'(x)=2x\sin x+x^2\cos x.\]
+  \begin{center}
+    \resizebox{0.82\linewidth}{!}{\input{plot.tex}}\par
+    График функции и касательная в точке $A$.
+  \end{center}}
+\block{Результат}{\LARGE
+  Так как $\sin(\pi/2)=1$ и $\cos(\pi/2)=0$,
+  получаем \textcolor{MyBlue}{$f'(\pi/2)=\pi$.}
+  \par\vspace{6cm}}
+\note[targetoffsetx=0cm,targetoffsety=-3cm,width=26cm]
+  {\Large Наклон касательной положителен.}
+\end{document}
