@@ -1,0 +1,71 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usetheme{Warsaw}
+\usecolortheme{beaver}
+\title{Производная произведения}
+\subtitle{Пример для функции $f(x)=x^2\sin x$}
+\author{Артём Юрченко}
+\institute{РУДН}
+\date{}
+
+\begin{document}
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Как найти наклон касательной?}
+  \begin{block}{Задача}
+    Найти производную функции $f(x)=x^2\sin x$
+    в точке $x_0=\pi/2$.
+  \end{block}
+  \pause
+  \begin{exampleblock}{Правило произведения}
+    Если $f(x)=g(x)h(x)$, то
+    \[f'(x)=g'(x)h(x)+g(x)h'(x).\]
+  \end{exampleblock}
+\end{frame}
+
+\begin{frame}{Производные множителей}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.47\textwidth}
+      \begin{block}{Первый множитель}
+        \[g(x)=x^2,\quad g'(x)=2x\]
+      \end{block}
+    \end{column}
+    \begin{column}{0.47\textwidth}
+      \begin{block}{Второй множитель}
+        \[h(x)=\sin x,\quad h'(x)=\cos x\]
+      \end{block}
+    \end{column}
+  \end{columns}
+  \begin{enumerate}
+    \item Подставим обе производные в формулу.
+    \item Вычислим значение в заданной точке.
+  \end{enumerate}
+\end{frame}
+
+% Следующие кадры вставляю здесь.
+\begin{frame}{Вывод формулы}
+  \begin{align*}
+    f(x)  &= x^2\sin x \\
+    \uncover<2->{f'(x)} &\uncover<2->{= (x^2)'\sin x + x^2(\sin x)'} \\
+    &\uncover<3->{= 2x\sin x + x^2\cos x.}
+  \end{align*}
+  \uncover<4->{\alert{Каждый множитель дифференцируем по очереди.}}
+\end{frame}
+
+\begin{frame}{Значение производной в точке}
+  \begin{itemize}
+    \item<1-> При $x_0=\pi/2$ получаем $\sin x_0=1$.
+    \item<2-> Так как $\cos x_0=0$, второе слагаемое равно нулю.
+    \item<3-> $f'(\pi/2)=2\cdot(\pi/2)\cdot 1+0=\pi$.
+  \end{itemize}
+  \uncover<3->{\begin{alertblock}{Ответ}
+    Угловой коэффициент касательной равен $\pi$.
+  \end{alertblock}}
+\end{frame}
+
+
+\end{document}
