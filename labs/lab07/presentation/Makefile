@@ -1,5 +1,7 @@
+.PHONY: all clean cleanall
+
 all:
-	-@quarto render
+	@quarto render
 
 clean:
 	-rm -rf _output

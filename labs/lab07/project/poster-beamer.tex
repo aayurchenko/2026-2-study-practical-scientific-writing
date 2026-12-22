@@ -1,0 +1,49 @@
+\documentclass[xcolor={svgnames}]{beamer}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{tikz}
+\usetheme{Madrid}
+\usecolortheme{seahorse}
+\usepackage[orientation=portrait,size=a0,scale=1.4]{beamerposter}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{}
+\title{Производная произведения}
+\author{Артём Юрченко}
+\institute{РУДН}
+\date{}
+\begin{document}
+\begin{frame}
+  \begin{center}
+    {\VeryHuge\bfseries\color{MidnightBlue}\inserttitle\par}
+    \vspace{1cm}
+    {\huge\insertauthor, \insertinstitute\par}
+  \end{center}
+  \vspace{2cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Задача}
+        \Large Найти наклон касательной к графику
+        $f(x)=x^2\sin x$ при $x_0=\pi/2$.
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{exampleblock}{Правило произведения}
+        \Large Для $f=gh$ получаем
+        \[f'=g'h+gh'.\]
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+  \begin{block}{Решение}
+    \Large
+    \[f'(x)=2x\sin x+x^2\cos x.\]
+    \centering
+    \resizebox{0.82\linewidth}{!}{\input{plot.tex}}\par
+    Синим показан график функции, красным показана касательная.
+  \end{block}
+  \begin{alertblock}{Ответ}
+    \Large В точке $x_0=\pi/2$ второе слагаемое равно нулю.
+    Угловой коэффициент касательной равен $\pi$.
+  \end{alertblock}
+\end{frame}
+\end{document}

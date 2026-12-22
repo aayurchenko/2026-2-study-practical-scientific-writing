@@ -1,0 +1,44 @@
+\documentclass[a0,portrait]{a0poster}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{multicol,graphicx,caption}
+\usepackage[svgnames]{xcolor}
+\usepackage{tikz}
+\columnsep=100pt
+\pagestyle{empty}
+\begin{document}
+\noindent
+\begin{minipage}{0.78\textwidth}
+  {\VeryHuge\bfseries\color{MidnightBlue} Производная произведения\par}
+  \vspace{1cm}
+  {\huge Артём Юрченко, РУДН\par}
+\end{minipage}%
+\begin{minipage}{0.22\textwidth}
+  \raggedleft\includegraphics[width=0.8\linewidth]{logo_rudn.png}
+\end{minipage}
+\par\vspace{2cm}\hrule\vspace{1cm}
+\LARGE
+\begin{multicols}{2}
+  \section*{Задача}
+  Найти наклон касательной к графику
+  $f(x)=x^2\sin x$ в точке $x_0=\pi/2$.
+  \section*{Решение}
+  Для произведения двух дифференцируемых функций
+  применим правило
+  \[(gh)'=g'h+gh'.\]
+  Здесь $g(x)=x^2$ и $h(x)=\sin x$.
+  Тогда $g'(x)=2x$, а $h'(x)=\cos x$.
+  \[f'(x)=2x\sin x+x^2\cos x.\]
+  \columnbreak
+  \section*{Проверка}
+  При $x_0=\pi/2$ синус равен единице, а косинус равен нулю.
+  Поэтому остаётся первое слагаемое.
+  \[f'(\pi/2)=\pi.\]
+  \textcolor{MidnightBlue}{Угловой коэффициент касательной равен $\pi$.}
+\end{multicols}
+\begin{center}
+  \resizebox{0.82\textwidth}{!}{\input{plot.tex}}
+  \captionof{figure}{График функции и касательная в точке $A$}
+\end{center}
+\end{document}
