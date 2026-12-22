@@ -1,3 +1,11 @@
+# [7.0.0](https://gitverse.ru/aayurchenko/2026-2-study-practical-scientific-writing/compare/v6.0.0...v7.0.0) (2026-12-22)
+
+### Features
+
+* **lab07:** create Beamer slides and scientific posters in LaTeX ([557f45d](https://gitverse.ru/aayurchenko/2026-2-study-practical-scientific-writing/commits/557f45d0f0e8f185f994777ced540e1f3ae2c241))
+* **lab07:** document presentation and poster preparation ([eec0023](https://gitverse.ru/aayurchenko/2026-2-study-practical-scientific-writing/commits/eec0023d3e84ca06af0362f1f976e65913ef1aba))
+* **lab07:** prepare presentation on Beamer and scientific posters ([59ea1e7](https://gitverse.ru/aayurchenko/2026-2-study-practical-scientific-writing/commits/59ea1e766ba822b4d8b37fe0bba246f949c5ea16))
+
 # [6.0.0](https://gitverse.ru/aayurchenko/2026-2-study-practical-scientific-writing/compare/v5.0.0...v6.0.0) (2026-12-22)
 
 ### Features
